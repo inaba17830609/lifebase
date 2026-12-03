@@ -1,8 +1,8 @@
 'use strict';
-const RELEASE='0.5.1';
+const RELEASE='0.6.0';
 const ROOT=new URL(self.registration.scope);
 const CACHE='lifebase-release:'+ROOT.pathname+':'+RELEASE;
-const ASSETS=['index.html','app-v051.js','cloud-v040.js','style-v051.css','update-v051.js','xv-sunset-v040.jpg','manifest.json','icon-192.png','icon-512.png'];
+const ASSETS=['index.html','app-v060.js','cloud-v040.js','style-v060.css','update-v060.js','xv-sunset-v040.jpg','manifest.json','icon-192.png','icon-512.png'];
 const url=name=>new URL(name,ROOT).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
